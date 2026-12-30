@@ -1,0 +1,1 @@
+namespace LaunchTest; public partial class App : Microsoft.UI.Xaml.Application { Microsoft.UI.Xaml.Window w; public App() { InitializeComponent(); } protected override void OnLaunched(Microsoft.UI.Xaml.LaunchActivatedEventArgs e) { w = new MainWindow(); w.Activate(); } }

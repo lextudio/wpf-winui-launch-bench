@@ -1,0 +1,1 @@
+<Project Sdk="OpenAvalon.Sdk"><PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net11.0-windows</TargetFramework><UseWPF>true</UseWPF><Nullable>disable</Nullable><AssemblyName>LtOa</AssemblyName><RootNamespace>LaunchTest</RootNamespace></PropertyGroup></Project>

@@ -1,0 +1,1 @@
+namespace LaunchTest; public sealed partial class MainWindow : Microsoft.UI.Xaml.Window { public MainWindow() { InitializeComponent(); for (int i = 1; i <= 40; i++) List.Items.Add("Item " + i); AppWindow.MoveAndResize(new Windows.Graphics.RectInt32(100, 100, 1000, 700)); } }
